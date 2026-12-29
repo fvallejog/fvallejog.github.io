@@ -4,7 +4,7 @@
 <span>experiencia en proyectos ambientales</span>
 :::
 ::: {}
-<strong>+35</strong>
+<strong>+40</strong>
 <span>publicaciones científicas</span>
 :::
 ::: {}

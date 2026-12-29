@@ -8,9 +8,17 @@ Docencia, dirección de trabajos de titulación, producción científica y desar
 :::
 
 ::: {.timeline-item}
+### Gerente de Innovación y Desarrollo (I+D)
+
+**Partículas SpA · noviembre de 2026–actualidad**
+
+Evaluación de nuevos proyectos de investigación, innovación y desarrollo
+:::
+
+::: {.timeline-item}
 ### Gerente de Operaciones
 
-**Partículas SpA · abril de 2022–actualidad**
+**Partículas SpA · abril de 2022–octubre de 2026**
 
 Coordinación técnica y operacional de proyectos de calidad del aire, sistemas de pronóstico, reportería automática y soluciones de datos ambientales.
 :::
