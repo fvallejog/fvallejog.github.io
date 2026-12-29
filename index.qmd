@@ -13,7 +13,7 @@ toc: false
 <p class="hero-lead">Integro ingeniería, datos y modelación para desarrollar <span class="typing-text" data-phrases='["pronósticos ambientales más precisos.","procesos industriales más eficientes.","decisiones sustentadas en evidencia.","soluciones científicas aplicadas."]'>pronósticos ambientales más precisos.</span><span class="typing-cursor" aria-hidden="true">|</span></p>
 
 <div class="role-line"><strong>Profesor e investigador</strong><span>Universidad Nacional de Chimborazo</span></div>
-<div class="role-line"><strong>Gerente de Operaciones</strong><span>Partículas SpA</span></div>
+<div class="role-line"><strong>Gerente de Innovación y Desarrollo (I+D)</strong><span>Partículas SpA</span></div>
 
 <div class="hero-actions">
   <a class="btn btn-primary" href="perfil.html">Conocer mi trayectoria</a>
